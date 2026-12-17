@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050208">
+<title>القضية ٠٢١ — المحققة لجين</title>
+<style>
+:root{color-scheme:dark;--purple:#b77cf6;--muted:#917caa;--white:#f6eaff;--ink:#050208}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--ink);color:var(--white);font-family:ui-monospace,SFMono-Regular,Consolas,"Courier New",monospace}body{overscroll-behavior:none}main{min-height:100svh;max-width:960px;margin:auto;display:flex;flex-direction:column;padding: max(16px,env(safe-area-inset-top)) clamp(18px,4vw,38px) max(18px,env(safe-area-inset-bottom));position:relative}header{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:11px;letter-spacing:.13em;color:var(--muted);padding-bottom:12px;border-bottom:1px solid #392045}.live{display:flex;align-items:center;gap:8px}.live:before{content:"";width:6px;height:6px;background:#c082ff;border-radius:50%;box-shadow:0 0 12px #c082ff}.screen{position:relative;min-height:290px;flex:1;height:clamp(330px,57svh,670px);max-height:670px;display:grid;place-items:center;overflow:hidden;isolation:isolate}.screen:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse,#2b0d4829,transparent 67%);z-index:-1}.screen canvas{width:100%;height:100%;position:absolute;inset:0;display:block}.screen:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0,transparent 3px,#00000018 4px);opacity:.4}.panel{max-width:620px;width:100%;margin:0 auto;text-align:center;z-index:2}.step{display:none}.step.active{display:block;animation:appear .65s both}.eyebrow{font-size:11px;letter-spacing:.22em;color:#bb89f0;margin:0 0 10px}h1,h2{margin:0;font-family:Georgia,serif;font-weight:400;line-height:1.05;font-size:clamp(34px,6vw,62px);letter-spacing:-.035em;text-shadow:0 0 26px #b469f84d}h2{font-size:clamp(29px,5vw,43px)}p{font-size:14px;line-height:1.65;color:#cbb9d8;margin:12px auto 17px;max-width:460px}.button,button{font:600 13px ui-monospace,monospace;letter-spacing:.04em;min-height:48px;border:1px solid #9960d4;border-radius:2px;padding:12px 24px;background:#1d102f;color:#f7eaff;cursor:pointer;transition:background .2s,box-shadow .2s}button:hover,button:focus-visible{background:#3d1e60;box-shadow:0 0 18px #b66ff34d;outline:none}button.secondary{border-color:#422751;background:transparent;color:#ba99d4}.buttons{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.cipher{font:700 clamp(24px,5vw,38px) ui-monospace,monospace;letter-spacing:.28em;color:#e8c5ff;margin:14px 0 11px;text-shadow:0 0 15px #9748df}.form{display:flex;justify-content:center;gap:7px;max-width:440px;margin:auto}.form input{width:100%;min-width:0;min-height:48px;padding:10px 14px;border:1px solid #563469;color:white;background:#110b1c;font:16px ui-monospace,monospace;border-radius:2px;text-transform:uppercase}.form input:focus{outline:1px solid #b77cf6}.hint{font:12px ui-monospace,monospace;color:#b49bc9;background:none;border:none;padding:8px;min-height:38px}.hint:hover{box-shadow:none;background:none;color:white}.feedback{min-height:24px;font-size:12px;line-height:1.4;color:#cda2fa;margin:6px 0}.foot{margin-top:20px;padding-top:12px;border-top:1px solid #2a1833;display:flex;justify-content:space-between;align-items:center;gap:8px;color:#866c9c;font-size:10px;letter-spacing:.12em}.foot button{padding:4px 10px;min-height:35px;font-size:10px}.ending em{color:#dfadff;font-style:normal}.ending p{font-family:Georgia,serif;font-size:17px;line-height:1.5}.revealText{opacity:0;transform:translateY(10px);transition:opacity 1s,transform 1s}.revealText.shown{opacity:1;transform:none}.bar{height:2px;background:#24132e;width:100%;max-width:250px;margin:15px auto}.bar i{display:block;width:0;height:100%;background:#ce91ff;box-shadow:0 0 12px #ce91ff}.sr{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}@keyframes appear{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}@media(max-width:480px){main{padding-left:14px;padding-right:14px}.screen{height:clamp(290px,49svh,510px);min-height:260px}.form button{padding:12px 14px}.panel p{font-size:13px}.foot{margin-top:14px;letter-spacing:.05em}.cipher{letter-spacing:.21em}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* Arabic typography and right-to-left layout */
+html,body{font-family:Tahoma,Arial,sans-serif;direction:rtl}
+header,.eyebrow,.foot,.hint,.button,button,.cipher, .form input{font-family:Tahoma,Arial,sans-serif;letter-spacing:0}
+header{font-size:13px}.eyebrow{font-size:13px}
+h1,h2{font-family:Georgia,"Times New Roman",Tahoma,serif;letter-spacing:0;line-height:1.25}
+p{font-size:16px;line-height:1.8}.panel p{font-size:16px}
+.form input{text-transform:none;text-align:right}
+.cipher{font-size:clamp(30px,6vw,44px);direction:rtl}
+.ending p{font-family:Tahoma,Arial,sans-serif;font-size:16px;line-height:1.9}
+.foot{font-size:11px}.foot button{font-size:11px}
+.hint,.feedback{font-size:14px}
+@media(max-width:480px){.screen{height:clamp(260px,44svh,490px);min-height:240px}.panel p{font-size:14px}.cipher{letter-spacing:0}.foot{letter-spacing:0}}
+[hidden]{display:none!important}.form button{white-space:nowrap;flex-shrink:0;padding-inline:16px}#continueCase{margin-top:5px}
+/* Interactive investigation interface */
+main.investigating .screen{height:150px;min-height:120px;max-height:150px;flex:none}
+main.investigating .panel{max-width:760px}
+.gamehead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:5px 0 16px;padding:10px 0;border-bottom:1px solid #372045}
+.gamehead span{font-size:13px;color:#d1a9fc}.gamehead strong{font:700 14px Tahoma,Arial;color:#f4deff}
+.gsteps{display:flex;gap:4px;flex:1;max-width:210px}.gsteps i{height:3px;background:#352144;flex:1}.gsteps i.done{background:#b47bea;box-shadow:0 0 7px #b47bea}.gsteps i.current{background:#eee0ff}
+.gamebox{text-align:right;display:grid;gap:12px}.gamebox h2{text-align:center}.gamebox .introcopy{text-align:center;margin:0 auto 10px;color:#d4c1e7;max-width:620px}
+.places,.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.places button{font-size:13px;padding:12px 6px}.places button.selected{background:#42235e;color:#fbeaff;border-color:#ce94ff}.places button small{display:block;margin-top:5px;color:#b8a0c6;font-size:11px}.evidence-list,.interrogation,.timeline,.answerlist{display:grid;gap:9px}.evidence-list button,.answerlist button,.timeline button,.interrogation button{width:100%;text-align:right;background:#120a1d;border:1px solid #48305a;padding:14px 16px;line-height:1.6}.evidence-list button.found,.timeline button.found,.interrogation button.found{background:#20122b;border-color:#76539a;color:#e8cbff}.evidence-list strong,.interrogation strong{display:block;font-size:14px}.evidence-list small,.interrogation small{display:block;font-size:12px;color:#bea7d1;line-height:1.7;margin-top:6px;white-space:normal}.casecard{border:1px solid #63437c;background:linear-gradient(135deg,#190e27,#0c0812);padding:19px;border-radius:3px;line-height:1.85;text-align:right;color:#e3ccf6}.casecard strong{color:#eeceff}.casecard p{margin:5px 0;text-align:right;max-width:none}.casecard .time,.time{direction:ltr;unicode-bidi:isolate;display:inline-block;color:#e8bfff;font-family:Consolas,monospace}.gfeedback{font-size:14px;color:#e7bbff;min-height:22px;text-align:center;line-height:1.65;margin:5px 0}.gfeedback.ok{color:#e7d3ff}.gfeedback.bad{color:#f3b7ce}.game-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.game-actions button{min-height:46px}button:disabled{opacity:.35;cursor:default;box-shadow:none}.gamebadge{font-size:12px;color:#ddbbf3;white-space:nowrap}.notebook{border-block:1px solid #3a2448;margin-top:8px;text-align:right;padding:9px 0}.notebook summary{cursor:pointer;color:#d5b1f2;font-size:14px;padding:8px}.notebook ul{padding:3px 25px;margin:0 0 10px;line-height:1.9;font-size:13px;color:#d3c3e0}.notebook li{margin:6px 0}.order{direction:rtl;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:4px 0 10px}.order span{border:1px dashed #63437c;min-height:59px;padding:10px 3px;text-align:center;font-size:11px;line-height:1.5;color:#cfa8e8}.order .placed{border-style:solid;background:#2a163b;color:#f0d9ff}.timeline button:disabled{opacity:.48}.lockdisplay{direction:ltr;display:flex;justify-content:center;gap:9px;padding:10px}.lockdisplay span{min-width:44px;min-height:55px;border:1px solid #8c59bd;background:#180c26;display:grid;place-items:center;font:700 26px Consolas,monospace;color:#dfbbff}.keys{direction:ltr;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;max-width:300px;margin:auto;width:100%}.keys button{padding:9px;font:700 20px Consolas,monospace}.keys button.smallkey{font:600 13px Tahoma}.search-note{font-size:13px;color:#bc9dd3;text-align:center;margin:3px 0}#game .eyebrow{text-align:center;font-size:13px}
+@media(max-width:480px){main.investigating .screen{height:100px;max-height:100px;min-height:100px}.gamehead{margin:6px 0 12px}.gsteps{max-width:98px}.places button{font-size:12px;padding:9px 3px}.gamebox{gap:10px}.casecard{padding:13px}.evidence-list button,.answerlist button,.interrogation button,.timeline button{padding:13px;font-size:13px}.gamebox h2{font-size:29px}.order span{font-size:10px}.gamehead span,.gamehead strong{font-size:12px}.gamebadge{font-size:11px}}
+</style>
+</head>
+<body>
+<main>
+<header><span>القضية ٠٢١ / سري للغاية</span><span class="live" id="status">مختوم</span></header>
+<div class="screen" aria-label="أدلة متحركة وباقة زهور بنفسجية مرسومة بالرموز"><canvas id="visual" role="img" aria-label="رسومات رمزية متحركة تتغير مع حل اللغز"></canvas></div>
+<section class="panel">
+<div class="step active" id="intro"><p class="eyebrow">المحققة لجين</p><h1>القضية البنفسجية</h1><p>قبل منتصف الليل، اختفت باقة بنفسجية من معرض خاص. لم يُكسر الباب ولم يتضرر شيء، لكن أحد الحاضرين يخفي شيئًا. المحققة لجين، هذه قضيتكِ.</p><button id="open">ابدئي التحقيق</button></div>
+<div class="step" id="game"><div id="gameRoot"></div></div>
+<div class="step" id="reveal"><p class="eyebrow" id="phase">تم فك الشفرة</p><h2 id="revealTitle">جارٍ الكشف عن الهدية…</h2><div class="bar"><i id="progress"></i></div><p id="revealSubtitle">بدأت تتضح خيوط القضية.</p></div>
+<div class="step ending" id="ending"><p class="eyebrow">أُغلقت القضية / ٢١</p><h1>عيد ميلاد سعيد،<br><em>أيتها المحققة لجين.</em></h1><p>أحسنتِ يا محققة! القضية لم تكن سرقة، بل مفاجأة أُعدّت خصيصًا لكِ.<br><br>واحد وعشرون عامًا من التفرّد.<br>أتمنى لكِ عامًا مليئًا بالأسرار الجميلة، والفرح الذي يأتي دون موعد، والزهور بكل درجات البنفسجي. كل عام وأنتِ بخير يا لجين.</p><div class="buttons"><button class="secondary" id="again">أعيدي فتح القضية</button></div></div>
+</section>
+<footer class="foot"><span id="telemetry">الأدلة مغلقة · محرك الرسوم</span><button id="full" type="button" class="secondary">ملء الشاشة</button></footer>
+</main>
+<script>
+'use strict';
+// Everything is rendered in this file; there are no libraries, images, trackers or network calls.
+const $=s=>document.querySelector(s),canvas=$('#visual'),ctx=canvas.getContext('2d'),status=$('#status'),telemetry=$('#telemetry');
+const W=720,H=660,DX=6.5,DY=8;const palette=['#32104d','#4f1b75','#702aa2','#9950d4','#bb76f4','#d7a0ff','#f4ddff','#fff1ff'];
+const alphabet='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ*+.:;#@%/<>[]';let seed=2107;
+function random(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ease=v=>{v=clamp(v);return v*v*(3-2*v)},mix=(a,b,t)=>a+(b-a)*t;
+const mask=document.createElement('canvas');mask.width=W;mask.height=H;const m=mask.getContext('2d',{willReadFrequently:true});m.direction='ltr';
+function clear(){m.setTransform(1,0,0,1,0,0);m.clearRect(0,0,W,H)}
+function path(fill,stroke,width,draw){m.beginPath();draw(m);if(fill){m.fillStyle=fill;m.fill()}if(stroke){m.strokeStyle=stroke;m.lineWidth=width;m.lineJoin='round';m.lineCap='round';m.stroke()}}
+function gradient(x1,y1,x2,y2,stops){let g=m.createLinearGradient(x1,y1,x2,y2);stops.forEach(([v,c])=>g.addColorStop(v,c));return g}
+function font(text,x,y,size){m.font='bold '+size+'px monospace';m.textAlign='center';m.textBaseline='middle';m.fillStyle='#e2e2e2';m.fillText(text,x,y,W-60)}
+function sample(){const a=m.getImageData(0,0,W,H).data,points=[];for(let y=4;y<H;y+=DY)for(let x=DX/2;x<W;x+=DX){const i=(Math.floor(y)*W+Math.floor(x))*4,alpha=a[i+3]/255,l=(a[i]+a[i+1]+a[i+2])/765;if(alpha>.12){points.push({x,y,b:clamp(l),a:alpha,r:random(),ch:Math.floor(random()*alphabet.length)})}}return points}
+// Original case-file artwork: envelope, embossed evidence seal, magnifying glass.
+function envelope(){clear();let g=gradient(120,200,610,480,[[0,'#cfcfcf'],[.45,'#6a6a6a'],[1,'#b8b8b8']]);path('#202020','#aaa',5,c=>{c.roundRect(94,162,532,340,16)});path(g,'#dedede',4,c=>{c.moveTo(98,171);c.lineTo(360,385);c.lineTo(622,171);c.closePath()});path('#333','#969696',3,c=>{c.moveTo(98,496);c.lineTo(278,340);c.lineTo(360,397);c.lineTo(442,340);c.lineTo(622,496);c.closePath()});path('#8f8f8f','#eee',5,c=>c.arc(360,382,46,0,Math.PI*2));m.fillStyle='#181818';m.font='bold 28px monospace';m.textAlign='center';m.textBaseline='middle';m.fillText('21',360,385);return sample()}
+// The magnifier is original geometry, not a character or screenshot.
+function magnifier(){clear();path('#4d4d4d','#eee',6,c=>{c.moveTo(430,386);c.lineTo(584,540);c.quadraticCurveTo(610,555,626,530);c.quadraticCurveTo(632,517,615,500);c.lineTo(462,350);c.closePath()});let g=m.createRadialGradient(316,246,20,340,282,159);g.addColorStop(0,'#1e1e1e');g.addColorStop(.73,'#242424');g.addColorStop(.87,'#606060');g.addColorStop(1,'#ededed');path(g,'#f5f5f5',7,c=>c.arc(332,272,161,0,Math.PI*2));path(null,'#9d9d9d',5,c=>c.arc(332,272,136,0,Math.PI*2));path(null,'#ddd',8,c=>c.arc(332,272,114,3.45,4.88));font('?',332,273,127);return sample()}
+// Each rose is a set of overlapping hand-shaped petal surfaces with bright, curled edges.
+function rose(x,y,r,rotation){m.save();m.translate(x,y);m.rotate(rotation);m.scale(r/150,r/150);const rings=[{radius:75,w:78,h:68,n:6,angle:.08},{radius:51,w:55,h:55,n:5,angle:.54},{radius:30,w:39,h:38,n:4,angle:.15},{radius:12,w:24,h:25,n:3,angle:.77}];for(let k=0;k<rings.length;k++){let q=rings[k];for(let j=0;j<q.n;j++){m.save();m.rotate(j*2*Math.PI/q.n+q.angle);m.translate(0,-q.radius);let w=q.w,h=q.h;let g=gradient(0,-h,0,h*.8,[[0,'#f0f0f0'],[.08,'#cfcfcf'],[.31,'#787878'],[.62,'#393939'],[1,'#131313']]);path(g,'#989898',2.5,c=>{c.moveTo(-w*.08,h*.73);c.bezierCurveTo(-w*.94,h*.25,-w*1.07,-h*.61,-w*.65,-h*.74);c.bezierCurveTo(-w*.14,-h*1.14,w*.45,-h*.96,w*.76,-h*.57);c.bezierCurveTo(w*1.03,-h*.1,w*.53,h*.5,-w*.08,h*.73);c.closePath()});path(null,'#ededed',3,c=>{c.moveTo(-w*.72,-h*.66);c.bezierCurveTo(-w*.12,-h*.97,w*.41,-h*.8,w*.74,-h*.58)});m.restore()}}m.restore()}
+function leaf(x,y,angle,length){m.save();m.translate(x,y);m.rotate(angle);let g=gradient(0,-length*.25,length,0,[[0,'#404040'],[.45,'#b6b6b6'],[1,'#505050']]);path(g,'#797979',2,c=>{c.moveTo(0,0);c.quadraticCurveTo(length*.3,-length*.38,length,0);c.quadraticCurveTo(length*.43,length*.42,0,0);c.closePath()});path(null,'#bdbdbd',2,c=>{c.moveTo(0,0);c.lineTo(length,0)});m.restore()}
+function bouquet(){clear();let flowers=[[224,226,104,-.2],[477,218,102,.34],[348,132,98,.2],[143,340,72,-.6],[565,329,74,.4],[351,307,127,.1]];for(let [x,y,r] of flowers){path(null,'#777',11,c=>{c.moveTo(x,y+r*.45);c.quadraticCurveTo(x,450,350,615)});path(null,'#c7c7c7',2,c=>{c.moveTo(x+3,y+r*.5);c.quadraticCurveTo(x+3,450,353,612)})}leaf(303,490,-2.63,115);leaf(380,486,-.2,127);leaf(260,420,-2.83,126);leaf(449,420,-.34,120);leaf(325,540,-2.47,92);
+for(let f of flowers)rose(...f);
+let g=gradient(310,519,410,580,[[0,'#eee'],[.3,'#737373'],[.55,'#f1f1f1'],[1,'#737373']]);path(g,'#c7c7c7',3,c=>{c.moveTo(350,547);c.bezierCurveTo(285,495,262,520,267,556);c.bezierCurveTo(278,581,325,560,350,551);c.bezierCurveTo(377,515,435,497,440,538);c.bezierCurveTo(443,573,392,576,350,551);c.closePath()});path('#ccc','#eee',2,c=>c.roundRect(337,536,31,28,6));return sample()}
+function number(){clear();let g=gradient(0,120,0,530,[[0,'#f5f5f5'],[.38,'#b7b7b7'],[.67,'#696969'],[1,'#f3f3f3']]);m.font='bold 365px monospace';m.textAlign='center';m.textBaseline='middle';m.fillStyle=g;m.fillText('21',W/2,H/2+16,640);return sample()}
+const shapes=[envelope(),magnifier(),bouquet(),number()];
+const atlas=document.createElement('canvas');const S=24;atlas.width=alphabet.length*S;atlas.height=palette.length*S;const a=atlas.getContext('2d');a.direction='ltr';a.font='bold 15px monospace';a.textAlign='center';a.textBaseline='middle';for(let i=0;i<palette.length;i++)for(let j=0;j<alphabet.length;j++){a.fillStyle=palette[i];a.shadowColor=palette[i];a.shadowBlur=i>4?3:0;a.fillText(alphabet[j],j*S+S/2,i*S+S/2)}
+let ww,hh,dpr,scale,ox,oy;function resize(){let r=canvas.getBoundingClientRect();ww=r.width;hh=r.height;dpr=Math.min(devicePixelRatio||1,3);canvas.width=Math.round(ww*dpr);canvas.height=Math.round(hh*dpr);scale=Math.min(ww/W,hh/H);ox=(ww-W*scale)/2;oy=(hh-H*scale)/2}new ResizeObserver(resize).observe(canvas);resize();
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const stars=Array.from({length:95},()=>({x:Math.floor(random()*110)/110,y:random(),phase:random(),c:Math.floor(random()*alphabet.length),speed:.014+random()*.036}));let active=0,previous=-1,changed=performance.now(),revealStart=0,stage='intro',last=0,finished=false;
+function setShape(n){if(n===active)return;previous=active;active=n;changed=performance.now()}
+function glyph(x,y,c,b,opacity,size=17){let row=Math.round(clamp(b)*(palette.length-1));ctx.globalAlpha=clamp(opacity);ctx.drawImage(atlas,c*S,row*S,S,S,x-size/2,y-size/2,size,size)}
+function changeStep(n){document.querySelectorAll('.step').forEach(e=>e.classList.toggle('active',e.id===n));document.querySelector('main').classList.toggle('investigating',n==='game');stage=n}
+function draw(now){requestAnimationFrame(draw);if(now-last<30||!ww||!hh)return;last=now;let t=reduced?0:now/1000,age=reduced?3:(now-changed)/1000;
+if(stage==='reveal'){let elapsed=(now-revealStart)/1000;if(reduced)elapsed=20;$('#progress').style.width=(clamp(elapsed/12)*100)+'%';if(elapsed>=12&&!finished){finished=true;setShape(2);status.textContent='أُغلقت القضية';changeStep('ending');telemetry.textContent='تم تسليم الهدية · ٠٢١'}else if(elapsed>=7&&active!==3){setShape(3);$('#phase').textContent='الدليل الأخير';$('#revealTitle').textContent='الفصل الحادي والعشرون';$('#revealSubtitle').textContent='يبدأ فصل جديد من حكايتكِ.'}else if(elapsed<7){$('#phase').textContent='تم العثور على الهدية';$('#revealTitle').textContent='باقة من الزهور البنفسجية.'}}
+ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,ww,hh);ctx.save();ctx.translate(ox,oy);ctx.scale(scale,scale);
+for(let s of stars){let x=s.x*W,y=((s.y+t*s.speed)%1)*H;for(let j=0;j<(s.phase>.7?4:1);j++)glyph(x,y-9*j,s.c,.30-j*.04,.25/(j+1),15)}
+let glow=ctx.createRadialGradient(W/2,H/2,0,W/2,H/2,320);glow.addColorStop(0,'#5d23961d');glow.addColorStop(1,'#00000000');ctx.globalAlpha=1;ctx.fillStyle=glow;ctx.fillRect(0,0,W,H);
+if(previous>=0&&age<1.3){let q=1-ease(age/1.3);for(let p of shapes[previous]){let k=(1-q)*54;glyph(p.x+Math.sin(p.r*44)*k,p.y+Math.cos(p.r*44)*k,p.ch,p.b,q*p.a,15)}}
+const current=shapes[active],speed=active===2?3.4:2;
+for(let p of current){let delay=active===2?(1-p.y/H)*.55+p.r*.45:p.x/W*.55+p.r*.45;let q=ease((age-delay)/speed*2.5);if(q<=0)continue;
+let wave=Math.max(0,1-Math.abs(p.y-((t*96)%(H+110)-55))/55)*.17;let twinkle=.07*Math.sin(t*2.4+p.r*47);let drift=(1-q)*40;let px=p.x+Math.sin(p.r*70)*drift,py=p.y+Math.cos(p.r*70)*drift;
+let b=clamp(p.b*.93+wave+twinkle+.06),opacity=p.a*q*(.50+p.b*.50);
+let c=Math.floor((p.ch+(q<.94?Math.floor(t*10):Math.floor(t*.6+p.r*2)))%alphabet.length);
+glyph(px,py,c,b,opacity,16.5)}
+ctx.globalAlpha=1;ctx.restore();telemetry.textContent=stage==='ending'?'القضية مغلقة · '+current.length+' رمزًا':stage==='game'?'التحقيق جارٍ · '+digits(stateGame.phase+1)+' / ٦':stage==='reveal'?'جارٍ الكشف · '+current.length+' رمزًا':'الأدلة مختومة · '+current.length+' رمزًا'
+}
+// CASE 021 — original investigation. All evidence and state live locally.
+const evidence=[
+ {id:'ribbon',place:0,name:'الشريط البنفسجي',detail:'على الطاولة قطعة من شريط بنفسجي ممزق. الباقة نُقلت داخل صندوق طويل، لا في يد شخص مكشوفة.'},
+ {id:'window',place:0,name:'النافذة والقفل',detail:'النافذة مغلقة من الداخل، ولا آثار كسر. مَن نقل الباقة استخدم الباب الإلكتروني.'},
+ {id:'note',place:0,name:'الرسالة المطوية',detail:'ورقة قرب المزهرية: «ستجدين ما اختفى في الخزانة رقم ٢١. رمزها: رقما البطاقة التي دخلت، ثم دقيقة الدخول».'},
+ {id:'door',place:1,name:'سجل الباب الإلكتروني',detail:'23:42 — دخول بالبطاقة 07. 23:46 — خروج بالبطاقة نفسها. لا دخول آخر بين 23:40 و23:50.'},
+ {id:'camera',place:1,name:'لقطة الكاميرا',detail:'23:44 — يظهر شخص يحمل صندوقًا طويلًا مربوطًا بشريط بنفسجي. في معصمه سوار فضي رفيع. الوجه خارج الإطار.'},
+ {id:'receipt',place:2,name:'إيصال المقهى',detail:'23:43 — دفعت سارة ثمن قهوتها. يؤكد عامل المقهى أنها بقيت هناك حتى 23:49.'},
+ {id:'cards',place:2,name:'دفتر استعارة البطاقات',detail:'البطاقة 07 تخص ريم. عند 23:35 وقّعت نورة لاستعارتها، وأعادتها عند 23:50.'},
+ {id:'photo',place:2,name:'صورة الحاضرات',detail:'سارة ترتدي ساعة سوداء، ريم ترتدي سوارًا ذهبيًا، ونورة ترتدي سوارًا فضيًا رفيعًا.'}
+];
+const locations=['غرفة الورد','غرفة المراقبة','الاستقبال'];
+const suspects=[
+ {name:'سارة',desc:'زائرة المعرض',questions:[['أين كنتِ وقت الاختفاء؟','كنت في المقهى من 23:40 حتى 23:49، ودفعت ثمن القهوة عند 23:43.'],['هل رأيتِ شيئًا مريبًا؟','سمعت أن الباقة اختفت، لكني لم أذهب إلى غرفة الورد.']]},
+ {name:'ريم',desc:'مسؤولة المعرض',questions:[['أين كانت بطاقتكِ؟','استعارت نورة بطاقتي رقم 07 عند 23:35 وأعادتها عند 23:50.'],['هل دخلتِ غرفة الورد؟','لم أدخلها بعد إعارة البطاقة. كنت أرتب مكتب الاستقبال.']]},
+ {name:'نورة',desc:'مساعدة في التنظيم',questions:[['لماذا استعرتِ البطاقة؟','كنت أريد البحث عن شيء في المخزن. نعم، أخذت بطاقة ريم.'],['هل دخلتِ غرفة الورد؟','لا. لم أدخل غرفة الورد إطلاقًا بين 23:40 و23:50.']]}
+];
+const records=[
+ {id:'borrow',label:'استعارة البطاقة',time:'23:35',order:0},
+ {id:'entry',label:'فتح باب غرفة الورد',time:'23:42',order:1},
+ {id:'box',label:'ظهور الصندوق في الكاميرا',time:'23:44',order:2},
+ {id:'return',label:'إعادة البطاقة',time:'23:50',order:3}
+];
+const shuffled=[records[2],records[0],records[3],records[1]];
+const stateGame={phase:0,location:0,found:new Set(),interview:new Set(),suspect:0,order:[],accuseStep:0,code:'',cipher:'',feedback:'',bad:false,tries:0};
+const gameRoot=$('#gameRoot');
+function digits(n){return String(n).replace(/[0-9]/g,c=>'٠١٢٣٤٥٦٧٨٩'[+c])}
+function esc(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function action(text,act,value='',extra=''){return '<button type="button" data-act="'+act+'" data-val="'+esc(value)+'" '+extra+'>'+text+'</button>'}
+function noteList(){let notes=evidence.filter(e=>stateGame.found.has(e.id)).map(e=>'<li><strong>'+e.name+':</strong> '+e.detail+'</li>');suspects.forEach((o,i)=>o.questions.forEach((q,j)=>{if(stateGame.interview.has(i+'-'+j))notes.push('<li><strong>'+o.name+':</strong> «'+q[1]+'»</li>')}));return '<details class="notebook" id="notebook"><summary>دفتر الأدلة ('+digits(notes.length)+')</summary><ul>'+(notes.join('')||'<li>لم تجمعي أي دليل بعد.</li>')+'</ul></details>'}
+function tell(msg,bad=false){stateGame.feedback=msg;stateGame.bad=bad}
+function advance(){stateGame.phase++;stateGame.feedback='';stateGame.bad=false;stateGame.tries=0;renderGame();window.scrollTo({top:0,behavior:'smooth'})}
+function renderGame(){
+ const g=stateGame,oldNotebook=$('#notebook')?.open;let content='',title='',intro='';
+ const phases=['معاينة الموقع','إعادة بناء الأحداث','استجواب الشهود','الاستنتاج','الخزانة ٢١','كلمة السر'];
+ if(g.phase===0){
+  title='ماذا حدث في المعرض؟';intro='فتّشي المواقع الثلاثة. اضغطي على كل عنصر لفحصه وحفظ الدليل في دفتر التحقيق.';
+  content='<div class="places">'+locations.map((n,i)=>action(n+'<small>'+digits(evidence.filter(e=>e.place===i&&g.found.has(e.id)).length)+' / '+digits(evidence.filter(e=>e.place===i).length)+'</small>','location',i,'class="'+(i===g.location?'selected':'')+'"')).join('')+'</div><div class="casecard"><strong>'+locations[g.location]+'</strong><p>تفحّصي الأشياء والسجلات الموجودة هنا.</p></div><div class="evidence-list">'+evidence.filter(e=>e.place===g.location).map(e=>action('<strong>'+(g.found.has(e.id)?'✓ ':'⌕ ')+e.name+'</strong>'+(g.found.has(e.id)?'<small>'+e.detail+'</small>':'<small>اضغطي للفحص</small>'),'evidence',e.id,'class="'+(g.found.has(e.id)?'found':'')+'"')).join('')+'</div><div class="game-actions">'+action('تحليل تسجيلات المراقبة','next','',g.found.size<evidence.length?'disabled':'')+'</div><p class="search-note">الأدلة المجموعة: '+digits(g.found.size)+' من '+digits(evidence.length)+'</p>';
+ }else if(g.phase===1){
+  title='رتّبي الأحداث';intro='اختلطت سجلات المعرض. اختاري الأحداث بالترتيب الزمني الصحيح باستخدام دفتر الأدلة. ضعي أقدم حدث أولًا.';
+  content='<div class="order">'+Array.from({length:4},(_,i)=>{let r=records.find(r=>r.id===g.order[i]);return '<span class="'+(r?'placed':'')+'">'+(r?r.label:'الموضع '+digits(i+1))+'</span>'}).join('')+'</div><div class="timeline">'+shuffled.map(r=>action(r.label,'order',r.id,g.order.includes(r.id)?'disabled class="found"':'')).join('')+'</div><div class="game-actions">'+action('تراجع','undo','',g.order.length?'class="secondary"':'disabled class="secondary"')+action('تحقّقي من التسلسل','validateOrder','',g.order.length===4?'':'disabled')+'</div>';
+ }else if(g.phase===2){
+  title='الاستجواب';intro='ثلاث حاضرات، وستّ إجابات. استمعي لكل واحدة وقارني أقوالها بسجلات المعرض.';
+  const person=suspects[g.suspect];
+  content='<div class="places">'+suspects.map((o,i)=>action(o.name+'<small>'+digits(o.questions.filter((_,j)=>g.interview.has(i+'-'+j)).length)+' / ٢</small>','suspect',i,'class="'+(i===g.suspect?'selected':'')+'"')).join('')+'</div><div class="casecard"><strong>'+person.name+'</strong><p>'+person.desc+'</p></div><div class="interrogation">'+person.questions.map((q,j)=>action('<strong>'+q[0]+'</strong>'+(g.interview.has(g.suspect+'-'+j)?'<small>«'+q[1]+'»</small>':'<small>اطرحي السؤال</small>'),'interview',j,'class="'+(g.interview.has(g.suspect+'-'+j)?'found':'')+'"')).join('')+'</div><div class="game-actions">'+action('تقديم الاستنتاج','next','',g.interview.size<6?'disabled':'')+'</div>';
+ }else if(g.phase===3){
+  if(g.accuseStep===0){title='من أخفتِ الباقة؟'.replace('أخفتِ','أخفى');intro='صاحبة البطاقة ليست بالضرورة من استخدمتها. اقرئي الأدلة جيدًا، ثم اختاري من كانت في الغرفة وقت الاختفاء.';content='<div class="answerlist">'+suspects.map((o,i)=>action('<strong>'+o.name+'</strong> — '+o.desc,'accuse',i)).join('')+'</div>'}
+  else if(g.accuseStep===1){title='الحجة القاطعة';intro='أي دليلين يربطان نورة بالبطاقة التي دخلت غرفة الورد؟';content='<div class="answerlist">'+action('سجل الباب + دفتر استعارة البطاقات','proof','correct')+action('قطعة الشريط + النافذة المغلقة','proof','wrong1')+action('إيصال المقهى + الرسالة المطوية','proof','wrong2')+'</div>'}
+  else{title='تأكدي من الهوية';intro='ما التفصيل المرئي الذي يؤكد أن صاحبة الصندوق هي نورة؟';content='<div class="answerlist">'+action('لون صندوق الورد','identity','box')+action('السوار الفضي في لقطة الكاميرا وصورة الحاضرات','identity','bracelet')+action('وقت شراء القهوة','identity','coffee')+'</div>'}
+ }else if(g.phase===4){
+  title='الخزانة رقم ٢١';intro='اعترفت نورة بأنها أخفت الباقة تنفيذًا لطلب خاص. وجدتِ الخزانة، لكنك تحتاجين رمزًا من أربعة أرقام.';
+  content='<div class="casecard"><strong>الرسالة المطوية</strong><p>«رقما البطاقة التي دخلت، ثم دقيقة الدخول».</p></div><div class="lockdisplay" aria-label="رمز الخزانة">'+Array.from({length:4},(_,i)=>'<span>'+(g.code[i]||'·')+'</span>').join('')+'</div><div class="keys">'+[1,2,3,4,5,6,7,8,9].map(n=>action(n,'digit',n)).join('')+action('مسح','erase','','class="smallkey"')+action('0','digit',0)+action('فتح','checkCode','','class="smallkey"')+'</div><div class="game-actions">'+action('تلميح','codeHint','','class="secondary"')+'</div>';
+ }else{
+  title='آخر أسرار القضية';intro='داخل الخزانة صندوق باسم المحققة لجين. ترك المرسل كلمة السر مقلوبة، وأنتِ وحدك من تعرفين اللون المقصود.';
+  content='<div class="cipher">يجسفنب</div><div class="form"><input id="finalword" autocomplete="off" spellcheck="false" placeholder="أدخلي كلمة السر" value="'+esc(g.cipher)+'"><button data-act="finalCipher" type="button">افتحي الهدية</button></div><div class="game-actions">'+action('تلميح','cipherHint','','class="secondary"')+'</div>';
+ }
+ gameRoot.innerHTML='<div class="gamehead"><strong>'+phases[g.phase]+'</strong><div class="gsteps">'+phases.map((_,i)=>'<i class="'+(i<g.phase?'done':i===g.phase?'current':'')+'"></i>').join('')+'</div><span>'+digits(g.phase+1)+' / '+digits(phases.length)+'</span></div><div class="gamebox"><p class="eyebrow">المحققة لجين</p><h2>'+title+'</h2><p class="introcopy">'+intro+'</p>'+content+'<div class="gfeedback '+(g.bad?'bad':'ok')+'" aria-live="polite">'+g.feedback+'</div>'+noteList()+'</div>';
+ if(oldNotebook)$('#notebook').open=true;
+ status.textContent=phases[g.phase];
+}
+function normalizeAnswer(value){return value.normalize('NFKC').replace(/[\u064B-\u065F\u0670\u0640\u200B-\u200F\u202A-\u202E\u2066-\u2069\uFEFF\s.,،!؟]/g,'').replace(/[ىیے]/g,'ي')}
+function unlockCase(){
+ if(stage!=='game'||stateGame.phase!==5)return;
+ status.textContent='تم فتح الملف';revealStart=performance.now();finished=false;
+ $('#progress').style.width='0%';$('#phase').textContent='تم حل القضية';$('#revealTitle').textContent='جارٍ الكشف عن الهدية…';$('#revealSubtitle').textContent='المفاجأة كانت لكِ منذ البداية.';
+ setShape(2);changeStep('reveal');window.scrollTo({top:0,behavior:'smooth'});
+}
+function newCase(){Object.assign(stateGame,{phase:0,location:0,found:new Set(),interview:new Set(),suspect:0,order:[],accuseStep:0,code:'',cipher:'',feedback:'',bad:false,tries:0});setShape(1);changeStep('game');renderGame();window.scrollTo({top:0,behavior:'smooth'})}
+function finalCipher(){const g=stateGame;g.cipher=$('#finalword').value;if(['بنفسجي','البنفسجي','بنفسج','البنفسج'].includes(normalizeAnswer(g.cipher))){unlockCase();return}g.tries++;tell('قارني الحروف من آخر الكلمة إلى أولها.',true);if(g.tries>=2){g.cipher='بنفسجي';tell('كلمة السر هي بنفسجي. اضغطي فتح الهدية.')}renderGame()}
+gameRoot.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-act]');if(!b||b.disabled)return;const a=b.dataset.act,v=b.dataset.val,g=stateGame;
+ if(g.phase===5&&$('#finalword'))g.cipher=$('#finalword').value;
+ switch(a){
+ case 'location':g.location=+v;tell('');break;
+ case 'evidence':g.found.add(v);tell('تم حفظ الدليل في دفتر التحقيق.');break;
+ case 'next':if((g.phase===0&&g.found.size===evidence.length)||(g.phase===2&&g.interview.size===6)){advance();return}break;
+ case 'order':if(g.order.length<4&&!g.order.includes(v)){g.order.push(v);tell('')}break;
+ case 'undo':g.order.pop();tell('');break;
+ case 'validateOrder':if(g.order.join(',')===records.map(r=>r.id).join(',')){advance();return}g.tries++;tell(g.tries>=2?'ابدئي باستعارة البطاقة ثم دخول الغرفة. راجعي توقيت الحدثين الآخرين.':'هناك حدث في المكان الخطأ. راجعي التوقيت في دفتر الأدلة.',true);g.order=[];break;
+ case 'suspect':g.suspect=+v;tell('');break;
+ case 'interview':g.interview.add(g.suspect+'-'+v);tell('تم تسجيل الإفادة.');break;
+ case 'accuse':if(+v===2){g.accuseStep=1;tell('اختيار جيد. لكن الاتهام يحتاج إلى دليل.')}else tell('راجعي سجل استعارة البطاقة 07 وقت الاختفاء.',true);break;
+ case 'proof':if(v==='correct'){g.accuseStep=2;tell('صحيح. بقي دليل يثبت الهوية.')}else tell('هذا الدليل لا يثبت مَن كانت تحمل البطاقة.',true);break;
+ case 'identity':if(v==='bracelet'){advance();return}tell('ابحثي عن تفصيل في الكاميرا ظهر كذلك في صورة الحاضرات.',true);break;
+ case 'digit':if(g.code.length<4)g.code+=v;tell('');break;
+ case 'erase':g.code=g.code.slice(0,-1);tell('');break;
+ case 'codeHint':tell('البطاقة 07، ووقت الدخول 23:42. اكتبي رقم البطاقة ثم الدقيقة.');break;
+ case 'checkCode':if(g.code==='0742'){advance();return}g.tries++;tell(g.tries>=2?'رمز الخزانة: 0742.':'الرمز غير صحيح. راجعي سجل الباب والرسالة.',true);g.code='';break;
+ case 'cipherHint':g.tries++;tell(g.tries>=2?'كلمة السر هي بنفسجي.':'اقرئي الكلمة من آخر حرف إلى أول حرف.');if(g.tries>=2)g.cipher='بنفسجي';break;
+ case 'finalCipher':finalCipher();return;
+ }renderGame();
+});
+gameRoot.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='finalword'){e.preventDefault();finalCipher()}});
+$('#open').onclick=newCase;
+$('#again').onclick=()=>{changeStep('intro');setShape(0);status.textContent='مختوم';finished=false;window.scrollTo({top:0,behavior:'smooth'})};
+$('#full').onclick=async()=>{try{if(document.fullscreenElement){await document.exitFullscreen()}else if(document.documentElement.requestFullscreen){await document.documentElement.requestFullscreen()}else{$('#full').textContent='غير مدعوم'}}catch{$('#full').textContent='غير متاح'}};
+document.addEventListener('fullscreenchange',()=>{$('#full').textContent=document.fullscreenElement?'الخروج من ملء الشاشة':'ملء الشاشة'});
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>
